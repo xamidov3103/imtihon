@@ -1,0 +1,54 @@
+
+.laziz{
+    text-align: center;
+    background-color: rgb(4, 107, 4);
+    color: aliceblue;
+}
+
+.vv{
+    background-color: rgb(208, 209, 211);
+}
+
+
+
+img{
+    border-radius: 10px;
+}
+    
+button{
+    background-color: green;
+    width: 10%;
+}
+
+table{
+    width: 100%;
+    border: 1px solid rgb(83, 83, 83);
+    border-collapse: collapse;
+}
+
+
+
+th, td {
+    border: 1px solid rgb(82, 80, 80);
+
+}
+iframe{
+    width: 100%;
+}
+.dd{
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+}
+
+.tt{
+    background-color: rgba(210, 208, 208, 0.934);
+}
+
+
+
+
+
+
+
+
